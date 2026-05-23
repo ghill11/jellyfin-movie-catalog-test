@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-05-23T02:30:03.3704894Z",
+  "count": 5,
+  "movies": [
+    {
+      "title": "Big Buck Bunny",
+      "year": 2008,
+      "runtime_seconds": null,
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "date_added": "2026-05-23T01:37:46.9180390Z",
+      "tmdb_id": "10378"
+    },
+    {
+      "title": "Cosmos Laundromat",
+      "year": 2015,
+      "runtime_seconds": null,
+      "genres": [
+        "Animation",
+        "Fantasy"
+      ],
+      "date_added": "2026-05-23T01:37:46.9744590Z",
+      "tmdb_id": "358332"
+    },
+    {
+      "title": "Elephants Dream",
+      "year": 2006,
+      "runtime_seconds": null,
+      "genres": [
+        "Animation",
+        "Science Fiction"
+      ],
+      "date_added": "2026-05-23T01:37:46.9614563Z",
+      "tmdb_id": "9761"
+    },
+    {
+      "title": "Sintel",
+      "year": 2010,
+      "runtime_seconds": null,
+      "genres": [
+        "Animation",
+        "Fantasy"
+      ],
+      "date_added": "2026-05-23T01:37:46.9337421Z",
+      "tmdb_id": "45745"
+    },
+    {
+      "title": "Tears of Steel",
+      "year": 2012,
+      "runtime_seconds": null,
+      "genres": [
+        "Science Fiction",
+        "Animation"
+      ],
+      "date_added": "2026-05-23T01:37:46.9478575Z",
+      "tmdb_id": "133701"
+    }
+  ]
+}
